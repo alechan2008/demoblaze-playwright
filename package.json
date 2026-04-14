@@ -1,0 +1,23 @@
+{
+  "name": "demoblaze-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test:smoke": "playwright test --project=chromium --grep @smoke",
+    "test:regression_full": "playwright test --project=chromium --project=firefox --grep @regression",
+    "test:regression": "playwright test --project=chromium --grep @regression",
+    "test:catalog": "playwright test tests/catalog --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.2"
+  }
+}
